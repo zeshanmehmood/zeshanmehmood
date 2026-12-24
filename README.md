@@ -1,16 +1,21 @@
-## Hi there 👋
+<!-- Zeshan Mehmood · GitHub Profile README -->
 
-<!--
-**zeshanmehmood/zeshanmehmood** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img alt="Zeshan Mehmood — Full-Stack Software Engineer" src="./assets/hero-light.svg" width="100%">
+</picture>
 
-Here are some ideas to get you started:
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/bento-light.svg">
+  <img alt="Core stack, how I build, and certifications" src="./assets/bento-light.svg" width="100%">
+</picture>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://zeshanmehmood.com"><b>Portfolio</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/zeshanmehmood/"><b>LinkedIn</b></a>
+  &nbsp;·&nbsp;
+  <a href="mailto:hello@zeshanmehmood.com"><b>Email</b></a>
+</p>
