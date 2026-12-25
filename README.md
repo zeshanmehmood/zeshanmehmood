@@ -3,8 +3,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img alt="Zeshan Mehmood — Full-Stack Software Engineer" src="./assets/hero-light.svg" width="100%">
+  <img alt="Zeshan Mehmood — Product-Minded Full-Stack Software Engineer" src="./assets/hero-light.svg" width="100%">
 </picture>
+
+<p align="center">
+  <b>Product-Minded Full-Stack Software Engineer</b> · TypeScript, React, Next.js, Node.js, C#, .NET &amp; SQL
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-dark.svg">
